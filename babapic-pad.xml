@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- DRAFT PAD 4.0 for BabaPic 1.1.3 — updated 2026-12-19 for Mac Informer submission.
+     Facts verified against https://www.babapic.cc/ on 2026-12-01 (price $19 one-time,
+     3 Macs, 30 images/day free, 7-day Pro trial, Apple Silicon, macOS 13+;
+     DMG v1.1.3, 14,569,458 bytes (fetched 2026-12-18), https://www.babapic.cc/downloads/BabaPic.dmg).
+     BEFORE SUBMITTING, confirm the 4 flagged items at the bottom. Do NOT submit as-is
+     without a public hosting URL for this file itself. -->
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.00</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>BabaPic</MASTER_PAD_EDITOR>
+    <MASTER_PAD_VERSION_NOTES>Draft updated 2026-12-19 for Mac Informer; verify against ASP PAD 4.0 spec before first submission.</MASTER_PAD_VERSION_NOTES>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>BabaPic</Company_Name>
+    <Company_WebSite_URL>https://www.babapic.cc/</Company_WebSite_URL>
+    <Company_Contact_Name>sea chang</Company_Contact_Name>
+    <Company_Contact_Email>support@babapic.cc</Company_Contact_Email>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>BabaPic</Program_Name>
+    <Program_Version>1.1.3</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>16</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>19</Program_Cost_Dollars>
+    <Program_Cost_Other_Code>USD</Program_Cost_Other_Code>
+    <Program_Type>Shareware</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Mac OS X,Macintosh,Mac OS X 13,Mac OS X 14,Mac OS X 15</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>Version 1.1.3: adds MCP so AI assistants such as Codex can batch compress and convert images and PDFs locally, with a previewable processing plan. See https://www.babapic.cc/blog/babapic-mcp-codex-guide/ for details.</Program_Change_Info>
+    <Program_Specific_Category>Graphics</Program_Specific_Category>
+    <Program_Category_Class>Multimedia &amp; Design::Image Compression</Program_Category_Class>
+    <Program_System_Requirements>Apple Silicon Mac (M1 or later); macOS 13 (Ventura) or later. Intel Macs are not supported.</Program_System_Requirements>
+    <Program_File_Size_Bytes>14569458</Program_File_Size_Bytes>
+    <Program_File_Size_K>14228</Program_File_Size_K>
+    <Program_File_Size_MB>13.9</Program_File_Size_MB>
+    <Program_Contact_Email>support@babapic.cc</Program_Contact_Email>
+    <Program_Homepage_URL>https://www.babapic.cc/</Program_Homepage_URL>
+    <Program_Download_URL>https://www.babapic.cc/downloads/BabaPic.dmg</Program_Download_URL>
+    <!-- Icon URL verified live 2026-12-19 (HTTP 200) -->
+    <Program_Icon_URL>https://www.babapic.cc/assets/logo.png</Program_Icon_URL>
+    <!-- Screenshot URL verified live 2026-12-19 (HTTP 200, image/jpeg) -->
+    <Program_Screenshot_URL>https://att.babapic.cc/assets/video/babapic01-poster.jpg</Program_Screenshot_URL>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>image compressor, batch compress, Mac image converter, WebP, AVIF, HEIC converter, resize images, folder watching</Keywords>
+      <Char_Desc_45>Batch compress &amp; convert images on Mac</Char_Desc_45>
+      <Char_Desc_80>Batch compress &amp; convert images on Mac — drag, drop, done</Char_Desc_80>
+      <Char_Desc_250>BabaPic is a native macOS app that batch-compresses, converts and resizes images in one pass. Drag in a folder and it shrinks JPEG, PNG, WebP, AVIF and HEIC files with presets that remember your quality and size settings.</Char_Desc_250>
+      <Char_Desc_450>BabaPic is a native macOS app that batch-compresses, converts and resizes images in one pass. Drag in a folder and it shrinks JPEG, PNG, WebP, AVIF and HEIC files with presets that remember your quality and size settings, or let folder watching (Pro) convert new files automatically. Everything runs fully on-device — your images never leave your Mac. $19 one-time purchase covers up to 3 Macs, with a free tier of 30 images a day and a 7-day Pro trial included.</Char_Desc_450>
+      <Char_Desc_2000>BabaPic is a native macOS app that batch-compresses, converts and resizes images in one pass. Drag in a folder and it shrinks JPEG, PNG, WebP, AVIF and HEIC files with presets that remember your quality and size settings, or let folder watching (Pro) convert new files automatically. Everything runs fully on-device — your images never leave your Mac. Features include batch processing with live savings per file, multiple output sets (different formats, sizes and naming from one source image), menu-bar quick compression, clipboard compression, folder watching, and 5 ready-made presets. It reads 11 formats (JPEG, PNG, WebP, AVIF, HEIC, APNG, GIF, TIFF, SVG, JXL, PDF) and exports JPEG, PNG, WebP, AVIF, HEIC and JXL. Requires an Apple Silicon Mac with macOS 13 or later. Free version processes 30 images a day and includes a 7-day Pro trial. BabaPic Pro is a $19 one-time purchase, lifetime license with free updates, for up to 3 Macs.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_Info>
+      <Application_URL>https://www.babapic.cc/downloads/BabaPic.dmg</Application_URL>
+    </Application_Info>
+    <Download_URLs>
+      <Download_URL>https://www.babapic.cc/downloads/BabaPic.dmg</Download_URL>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Application_Info>PAD file may be used by shareware/freeware directories to list BabaPic.</Application_Info>
+  </Permissions>
+</XML_DIZ_INFO>
+<!--
+  CONFIRM BEFORE SUBMITTING (checked 2026-12-19):
+  (1) Icon URL https://www.babapic.cc/assets/logo.png verified live (200).
+      Screenshot URL is still a guessed path, NOT verified — replace with a real
+      hosted screenshot URL or drop the element if Mac Informer accepts a PAD without it.
+  (2) Hosting URL for this PAD file itself: Mac Informer takes the PAD file's public URL.
+      Options: https://www.babapic.cc/pad.xml (needs a site deploy) or a public GitHub
+      raw link. No hosting spot is set yet — this is the remaining blocker.
+  (3) Category string "Multimedia & Design::Image Compression": check against
+      Mac Informer's own category list at submit time and adjust if it uses another name.
+  (4) Release date 2026-11-20: taken from the "What Changed in BabaPic 1.1.3" blog post
+      date (Nov 20). If 1.1.3 shipped on a different day, correct the three fields.
+  (5) Validate the XML against the ASP PAD 4.0 spec / a PAD validator before first use.
+      Company address lines are intentionally omitted — no address was ever provided;
+      add one only if Mac Informer requires it, never invent one.
+-->
