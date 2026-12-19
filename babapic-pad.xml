@@ -61,12 +61,15 @@
   <WEB_INFO>
     <APPLICATION_URLS>
       <APPLICATION_INFO_URL>https://www.babapic.cc/</APPLICATION_INFO_URL>
+      <APPLICATION_HOME_URL>https://www.babapic.cc/</APPLICATION_HOME_URL>
+      <APPLICATION_EMAIL_URL>mailto:support@babapic.cc</APPLICATION_EMAIL_URL>
       <APPLICATION_ORDER_URL>https://www.babapic.cc/buy/</APPLICATION_ORDER_URL>
       <APPLICATION_SCREENSHOT_URL>https://att.babapic.cc/assets/video/babapic01-poster.jpg</APPLICATION_SCREENSHOT_URL>
       <APPLICATION_ICON_URL>https://www.babapic.cc/assets/logo.png</APPLICATION_ICON_URL>
       <APPLICATION_XML_FILE_URL>https://raw.githubusercontent.com/babageai/img-transit/main/babapic-pad.xml</APPLICATION_XML_FILE_URL>
     </APPLICATION_URLS>
     <DOWNLOAD_URLS>
+      <PRIMARY_DOWNLOAD_URL>https://www.babapic.cc/downloads/BabaPic.dmg</PRIMARY_DOWNLOAD_URL>
       <DOWNLOAD_URL>https://www.babapic.cc/downloads/BabaPic.dmg</DOWNLOAD_URL>
     </DOWNLOAD_URLS>
   </WEB_INFO>
