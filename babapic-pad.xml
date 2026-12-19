@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <XML_DIZ_INFO>
   <MASTER_PAD_VERSION_INFO>
     <MASTER_PAD_VERSION>4.00</MASTER_PAD_VERSION>
@@ -40,6 +40,13 @@
     <PROGRAM_FILE_SIZE_BYTES>14569458</PROGRAM_FILE_SIZE_BYTES>
     <PROGRAM_FILE_SIZE_K>14228</PROGRAM_FILE_SIZE_K>
     <PROGRAM_FILE_SIZE_MB>13.9</PROGRAM_FILE_SIZE_MB>
+    <FILE_INFO>
+      <FILE_VERSION>1.1.3</FILE_VERSION>
+      <FILE_NAME>BabaPic.dmg</FILE_NAME>
+      <FILE_SIZE_K>14228</FILE_SIZE_K>
+      <FILE_SIZE_BYTES>14569458</FILE_SIZE_BYTES>
+      <FILE_SIZE_MB>13.9</FILE_SIZE_MB>
+    </FILE_INFO>
   </PROGRAM_INFO>
   <PROGRAM_DESCRIPTIONS>
     <ENGLISH>
@@ -65,5 +72,6 @@
   </WEB_INFO>
   <PERMISSIONS>
     <DISTRIBUTION_PERMISSIONS>PAD file may be used by shareware/freeware directories to list BabaPic.</DISTRIBUTION_PERMISSIONS>
+    <EULA>BabaPic is provided as-is. Free version: 30 images per day. Pro license covers up to 3 Macs.</EULA>
   </PERMISSIONS>
 </XML_DIZ_INFO>
